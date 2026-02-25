@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trima Aesthetic Universe ✨</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background: linear-gradient(-45deg, #fbc2eb, #a6c1ee, #c2e9fb, #fbc2eb);
+            background-size: 400% 400%;
+            animation: gradientMove 10s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        .card {
+            position: relative;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(15px);
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            width: 320px;
+            color: white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 1.2s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .profile {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid white;
+        }
+
+        h1, p, button {
+            opacity: 0;
+            animation: fadeText 1s ease forwards;
+        }
+
+        h1 { animation-delay: 0.8s; }
+        p { animation-delay: 1.5s; }
+
+        button {
+            animation-delay: 2.2s;
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            color: #a6c1ee;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px white;
+        }
+
+        @keyframes fadeText {
+            to { opacity: 1; }
+        }
+
+        /* Bintang */
+        .star {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 2s infinite alternate;
+        }
+
+        @keyframes twinkle {
+            from { opacity: 0.2; }
+            to { opacity: 1; }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Musik -->
+    <audio autoplay loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Bintang -->
+    <div class="star" style="top:10%; left:20%;"></div>
+    <div class="star" style="top:30%; left:70%;"></div>
+    <div class="star" style="top:60%; left:40%;"></div>
+    <div class="star" style="top:80%; left:80%;"></div>
+
+    <div class="card">
+        <img src="https://i.imgur.com/6VBx3io.png" class="profile">
+        <h1>Hi, I'm Trima ✨</h1>
+        <p>Creative Web Developer 💖</p>
+        <button onclick="alert('You are unstoppable 💕')">Click Me</button>
+    </div>
+
+</body>
+</html>
